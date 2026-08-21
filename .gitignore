@@ -1,0 +1,9 @@
+index_cache
+outputs
+warehouse
+**/__pycache__/
+**/retieve/
+**/server/
+**/.research_sync_pending
+**/research_spool
+
