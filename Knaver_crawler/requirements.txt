@@ -1,0 +1,7 @@
+beautifulsoup4
+lxml
+pandas
+pyarrow
+requests
+tqdm
+urllib3
